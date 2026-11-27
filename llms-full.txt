@@ -54,7 +54,11 @@
 - Can urgent jobs be done? (งานด่วนทำได้ไหม?)
   Small jobs are fast. For large jobs, ask about pickup time first.
 - How do I contact the shop? (ติดต่อร้านอย่างไร?)
-  Contact via LINE or WhatsApp online, call 083 976 9828, or open
+  Contact via LINE or WhatsApp online, call 083 976 9828, or open Google Maps to navigate to the shop.
+- What are the opening hours? (ร้านเปิดกี่โมง?)
+  Open daily 09:00-21:00.
+- Can I send files from my phone? (ส่งไฟล์จากมือถือได้ไหม?)
+  Yes, send files online or bring them on a phone or USB to the shop.
   Google Maps for directions.
 
 ## Accuracy note
