@@ -15,7 +15,8 @@
 - LINE: https://line.me/ti/p/05i67TQ-yE
 - Google Maps: https://maps.app.goo.gl/1o8TwQ3QkttABbEy8
 - Opening hours: daily 09:00-21:00
-- Logo / share image: https://colorprinting.github.io/ColorPrinting/og-image.png
+- Logo: https://colorprinting.github.io/ColorPrinting/og-image.png
+- Share image (1200x630): https://colorprinting.github.io/ColorPrinting/share-image.png
 
 ## Services
 

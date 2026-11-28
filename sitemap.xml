@@ -9,5 +9,9 @@
       <image:loc>https://colorprinting.github.io/ColorPrinting/og-image.png</image:loc>
       <image:title>Color Printing Phuket logo</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://colorprinting.github.io/ColorPrinting/share-image.png</image:loc>
+      <image:title>Color Printing Phuket - color photo printing, A4 printing, copying, ID photos</image:title>
+    </image:image>
   </url>
 </urlset>
