@@ -31,6 +31,13 @@
 - รูปติดเอกสาร / ID and document photos / 证件照: photos for documents
   and applications.
 
+## Service pages
+
+- พิมพ์ภาพสี / Color Photo Printing: https://colorprinting.github.io/ColorPrinting/photo-printing.html
+- พิมพ์เอกสาร A4 / A4 Document Printing: https://colorprinting.github.io/ColorPrinting/a4-printing.html
+- ถ่ายเอกสาร / Document Copying: https://colorprinting.github.io/ColorPrinting/copying.html
+- รูปติดเอกสาร / ID Photo Docs: https://colorprinting.github.io/ColorPrinting/id-photo.html
+
 ## How it works
 
 1. Send files online, or bring files on a phone / USB, or bring the

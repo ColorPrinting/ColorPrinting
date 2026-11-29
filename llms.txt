@@ -24,6 +24,13 @@
   office copies, multiple sets. Single- or double-sided.
 - รูปติดเอกสาร / ID and document photos.
 
+## Service pages
+
+- พิมพ์ภาพสี / Color Photo Printing: https://colorprinting.github.io/ColorPrinting/photo-printing.html
+- พิมพ์เอกสาร A4 / A4 Document Printing: https://colorprinting.github.io/ColorPrinting/a4-printing.html
+- ถ่ายเอกสาร / Document Copying: https://colorprinting.github.io/ColorPrinting/copying.html
+- รูปติดเอกสาร / ID Photo Docs: https://colorprinting.github.io/ColorPrinting/id-photo.html
+
 ## How it works
 
 1. Send files online, or bring files on a phone / USB, or bring the
@@ -50,10 +57,6 @@
   Small jobs are fast. For large jobs, ask about pickup time first.
 - How do I contact the shop?
   Contact via LINE or WhatsApp online, or open Google Maps for directions.
-- What are the opening hours?
-  Open daily 09:00-21:00.
-- Can I send files from my phone?
-  Yes, send files online or bring them on a phone or USB to the shop.
 
 ## Accuracy note
 
