@@ -14,6 +14,7 @@
 - WhatsApp: +66 80 526 2382 (WhatsApp only, not the shop phone number)
 - LINE: https://line.me/ti/p/05i67TQ-yE
 - Google Maps: https://maps.app.goo.gl/1o8TwQ3QkttABbEy8
+- Coordinates: 8.0090494, 98.3616807 (from the Google Maps place page)
 - Opening hours: daily 09:00-21:00
 - Logo: https://colorprinting.github.io/ColorPrinting/og-image.png
 - Share image (1200x630): https://colorprinting.github.io/ColorPrinting/share-image.png
